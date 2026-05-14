@@ -121,7 +121,7 @@ USERRAM:	RS.B	0
 ;----------------------------------------------------------
 ;		CARTRIDGE HEADER INFORMATION
 ;----------------------------------------------------------
-		ORG	$0000
+        ORG	$0000
 		DC.L	ENDSTACK		;STACK POINTER
 		DC.L	CODESTART		;PROGRAM COUNTER
 
@@ -138,19 +138,19 @@ USERRAM:	RS.B	0
 		ENDR
 
 CARTRIDGEDATA:	DC.B	"SEGA GENESIS    "
-		DC.B	"GAMEHUT 2018.MAR"
-TITLE:		DC.B	"GAMEHUT TEST SHELL                              "
-		DC.B	"GAMEHUT TEST SHELL                              "
-		DC.B	"GH 00-0001 -01"	;PRODUCT NO;VERSION
-		DC.W	0			;CHECKSUM
-		DC.B	"J               "	;CONTROL DATA
-		DC.L	$000000,$3FFFFF 	;ROM ADDRESS
-		DC.L	$FF0000,$FFFFFF   	;RAM ADDRESS
-		DC.B	"            "    	;EXTERNAL RAM.
-		DC.B	"            "    	;MODEM DATA
-		DC.B	"                                        "	;MEMO
-		DC.B	"F               "	;RELEASE CODES
-;		NORG	$0200
+	            DC.B	"GAMEHUT 2018.MAR"
+TITLE:	        DC.B	"GAMEHUT TEST SHELL                              "
+                DC.B	"GAMEHUT TEST SHELL                              "
+                DC.B	"GH 00-0001 -01"	;PRODUCT NO;VERSION
+                DC.W	0			;CHECKSUM
+                DC.B	"J               "	;CONTROL DATA
+                DC.L	$000000,$3FFFFF 	;ROM ADDRESS
+                DC.L	$FF0000,$FFFFFF   	;RAM ADDRESS
+                DC.B	"            "    	;EXTERNAL RAM.
+                DC.B	"            "    	;MODEM DATA
+                DC.B	"                                        "	;MEMO
+                DC.B	"F               "	;RELEASE CODES
+;       NORG	$0200
 ;----------------------------------------------------------
 ;	SYSTEM INIT
 ;----------------------------------------------------------
